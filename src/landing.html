@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EACRMS - Ethiopian Athletics Competition & Registration Management System</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/landing.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">EACRMS</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#modules">Modules</a>
+        <a href="#competitions">Competitions</a>
+        <a href="#roles">Roles</a>
+        <a href="login.html" class="btn-nav">Login / Sign Up</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="landing-hero">
+        <div class="landing-hero-inner">
+          <span class="hero-badge">Ethiopian Athletics Federation Prototype</span>
+          <h1>Streamlined Competition &amp; Athlete Registration</h1>
+          <p class="hero-subtitle">
+            A centralized portal for registering athletes, managing clubs and
+            coaches, and tracking upcoming national track, field, and cross
+            country competitions across Ethiopia.
+          </p>
+          <div class="hero-actions">
+            <a href="login.html" class="btn-primary">Get Started</a>
+            <a href="index.html" class="btn-secondary">View Home Dashboard</a>
+          </div>
+          <div class="hero-stats" aria-label="Platform highlights">
+            <div class="stat-item">
+              <strong>4 Core Modules</strong>
+              <span>Athletes, Coaches, Clubs &amp; Competitions</span>
+            </div>
+            <div class="stat-item">
+              <strong>3 User Roles</strong>
+              <span>Athletes, Coaches &amp; Officials</span>
+            </div>
+            <div class="stat-item">
+              <strong>Structured Records</strong>
+              <span>JSON-backed registration workflow</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="modules" class="landing-section">
+        <div class="section-header">
+          <h2>System Modules</h2>
+          <p>Designed to keep competition and roster workflows clear and accessible.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Athlete Registration</h3>
+            <p>
+              Capture athlete profiles including full name, age, gender, and
+              affiliated club with structured record storage.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Coaches &amp; Clubs</h3>
+            <p>
+              Organize club rosters and connect coaches or club managers with
+              registered athletes for upcoming meets.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Competition Schedules</h3>
+            <p>
+              Browse upcoming national and regional championships with verified
+              dates, venues, and event categories.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Role-Based Access</h3>
+            <p>
+              Tailored workflows for athletes, coaches, and competition officials
+              through a unified sign-in portal.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="competitions" class="landing-section landing-section-alt">
+        <div class="section-header">
+          <h2>Upcoming Competitions</h2>
+          <p>Filter upcoming events by competition category.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter competitions">
+          <button type="button" class="filter-btn active" data-category="all">
+            All Events
+          </button>
+          <button type="button" class="filter-btn" data-category="track">
+            Track &amp; Field
+          </button>
+          <button type="button" class="filter-btn" data-category="cross-country">
+            Cross Country
+          </button>
+          <button type="button" class="filter-btn" data-category="youth">
+            Youth
+          </button>
+        </div>
+        <div id="competitionList" class="cards competition-grid">
+          <article class="card competition-card" data-category="track">
+            <span class="event-tag">Track &amp; Field</span>
+            <h3>Addis Ababa Grand Prix</h3>
+            <p>Date: January 18, 2027</p>
+            <p>Venue: Addis Ababa Stadium</p>
+          </article>
+          <article class="card competition-card" data-category="cross-country">
+            <span class="event-tag">Cross Country</span>
+            <h3>National Cross Country Trials</h3>
+            <p>Date: February 12, 2027</p>
+            <p>Venue: Sululta Training Grounds</p>
+          </article>
+          <article class="card competition-card" data-category="youth">
+            <span class="event-tag">Youth</span>
+            <h3>Youth Track Championship</h3>
+            <p>Date: March 05, 2027</p>
+            <p>Venue: Hawassa International Stadium</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="roles" class="landing-section">
+        <div class="section-header">
+          <h2>How It Works by Role</h2>
+          <p>Simple onboarding for every participant in the federation.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Athletes</h3>
+            <p>Create an account, maintain your profile, and register for eligible events.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Coaches &amp; Club Managers</h3>
+            <p>Coordinate club athletes and submit entries for upcoming championships.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Competition Officials</h3>
+            <p>Review competition rosters, verify entries, and publish event schedules.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 EACRMS - Ethiopian Athletics Federation</p>
+    </footer>
+
+    <script src="js/landing.js"></script>
+  </body>
+</html>
