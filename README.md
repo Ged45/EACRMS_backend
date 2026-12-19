@@ -37,3 +37,11 @@ Management course mini project.
 
 This project uses Git and GitHub for version control,
 branch management, and pull request reviews.
+
+## CI/CD
+
+The GitHub Actions workflow in `.github/workflows/ci-cd.yml` checks required
+site files and JavaScript syntax on pull requests and pushes to `main`. A
+successful push to `main` also deploys the static site in `src/` to GitHub
+Pages. To enable deployment, set the repository's **Settings > Pages > Build
+and deployment > Source** to **GitHub Actions**.
